@@ -6,8 +6,8 @@
 // TABS: book
 const META = { ls: "s4-cat-club-ch4" };
 const P = [
-  { id: "mess", phrase: "mess", ru: "беспорядок" },
-  { id: "tail", phrase: "tail", ru: "хвост" },
+  { id: "mess", phrase: "mess", ru: "беспорядок", img: "cc-mess" },
+  { id: "tail", phrase: "tail", ru: "хвост", img: "cc-tail" },
   { id: "sneeze", phrase: "sneeze", ru: "чихать", img: "sneezing-face" },
   { id: "laughing", phrase: "can't stop laughing", ru: "не могут перестать смеяться", img: "rolling-on-the-floor-laughing" },
   { id: "clean", phrase: "clean", ru: "убирать", img: "broom" },

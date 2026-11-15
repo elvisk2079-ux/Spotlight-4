@@ -6,14 +6,14 @@
 // TABS: book
 const META = { ls: "s4-cat-club-ch3" };
 const P = [
-  { id: "shopkeeper", phrase: "shopkeeper", ru: "продавец", img: "convenience-store" },
-  { id: "fresh", phrase: "fresh", ru: "свежий" },
-  { id: "counter", phrase: "counter", ru: "прилавок" },
-  { id: "giggle", phrase: "giggle", ru: "хихикать", img: "face-with-hand-over-mouth" },
-  { id: "hairy", phrase: "hairy", ru: "волосатый" },
-  { id: "delicious", phrase: "delicious", ru: "очень вкусный", img: "face-savoring-food" },
-  { id: "case", phrase: "just in case", ru: "на всякий случай" },
-  { id: "heavy", phrase: "heavy", ru: "тяжёлый", img: "person-lifting-weights" }
+  { id: "shopkeeper", phrase: "shopkeeper", ru: "продавец", img: "cc-shopkeeper" },
+  { id: "fresh", phrase: "fresh", ru: "свежий", img: "cc-fresh" },
+  { id: "counter", phrase: "counter", ru: "прилавок", img: "cc-counter" },
+  { id: "giggle", phrase: "giggle", ru: "хихикать", img: "cc-giggle" },
+  { id: "hairy", phrase: "hairy", ru: "волосатый", img: "cc-hairy" },
+  { id: "delicious", phrase: "delicious", ru: "очень вкусный", img: "cc-delicious" },
+  { id: "case", phrase: "just in case", ru: "на всякий случай", img: "cc-case" },
+  { id: "heavy", phrase: "heavy", ru: "тяжёлый", img: "cc-heavy" }
 ];
 P.forEach(p => { p.en = p.ru; });
 const DRILLS = [
@@ -47,37 +47,37 @@ const DRILLS = [
     ] },
   { type: "gaps", title: "Новые предложения", short: "Предложения", instr: "Это уже не из книжки! Прочитай и выбери подходящее слово.",
     items: [
-      { id: "shopkeeper", img: "convenience-store", t: "The {{*shopkeeper|counter|coconut}} says: \"Good morning! What can I get you?\"" },
+      { id: "shopkeeper", img: "cc-shopkeeper", t: "The {{*shopkeeper|counter|coconut}} says: \"Good morning! What can I get you?\"" },
       { id: "fresh", t: "This bread is {{*fresh|hairy|heavy}}. It's from today!" },
       { id: "counter", t: "Put your basket on the {{*counter|shopkeeper|case}}, please." },
-      { id: "giggle", img: "face-with-hand-over-mouth", t: "The joke is funny. The children {{*giggle|heavy|fresh}}." },
+      { id: "giggle", img: "cc-giggle", t: "The joke is funny. The children {{*giggle|heavy|fresh}}." },
       { id: "hairy", t: "My dog is big and {{*hairy|fresh|delicious}}." },
-      { id: "delicious", img: "face-savoring-food", t: "Mmm! Mum's pizza is {{*delicious|hairy|heavy}}!" },
+      { id: "delicious", img: "cc-delicious", t: "Mmm! Mum's pizza is {{*delicious|hairy|heavy}}!" },
       { id: "case", t: "Take some water, just in {{*case|counter|shop}}." },
-      { id: "heavy", img: "person-lifting-weights", t: "My school bag is very {{*heavy|fresh|delicious}}. There are a lot of books in it." }
+      { id: "heavy", img: "cc-heavy", t: "My school bag is very {{*heavy|fresh|delicious}}. There are a lot of books in it." }
     ] },
   { type: "order", title: "Собери фразу", short: "Фразы", instr: "Нажимай на слова по порядку.",
     items: [
-      { id: "shopkeeper", img: "convenience-store", q: "Что вам дать?", s: "What can I get you?" },
+      { id: "shopkeeper", img: "cc-shopkeeper", q: "Что вам дать?", s: "What can I get you?" },
       { id: "fresh", q: "Они сегодня свежие.", s: "They are fresh today." },
-      { id: "giggle", img: "face-with-hand-over-mouth", q: "Девочки хихикают.", s: "The girls giggle." },
-      { id: "delicious", img: "face-savoring-food", q: "Они выглядят очень вкусно!", s: "They look delicious!" },
+      { id: "giggle", img: "cc-giggle", q: "Девочки хихикают.", s: "The girls giggle." },
+      { id: "delicious", img: "cc-delicious", q: "Они выглядят очень вкусно!", s: "They look delicious!" },
       { id: "case", q: "На всякий случай!", s: "Just in case!" },
-      { id: "heavy", img: "person-lifting-weights", q: "Корзина очень тяжёлая.", s: "The basket is very heavy." },
+      { id: "heavy", img: "cc-heavy", q: "Корзина очень тяжёлая.", s: "The basket is very heavy." },
       { id: "counter", q: "На прилавке есть соль.", s: "There is salt on the counter." },
       { id: "hairy", q: "Кокос коричневый и волосатый.", s: "The coconut is brown and hairy." }
     ] },
   { type: "gaps", title: "Впиши слово", short: "Впиши", instr: "Выбери слово из рамки и впиши его в предложение.",
     bank: ["case", "counter", "delicious", "fresh", "giggle", "hairy", "heavy", "shopkeeper"],
     items: [
-      { id: "shopkeeper", img: "convenience-store", t: "Mr Brown is a [[shopkeeper]]." },
+      { id: "shopkeeper", img: "cc-shopkeeper", t: "Mr Brown is a [[shopkeeper]]." },
       { id: "fresh", t: "The tomatoes are [[fresh]] today." },
       { id: "counter", t: "The pepper is on the [[counter]]." },
-      { id: "giggle", img: "face-with-hand-over-mouth", t: "Mr Brown sneezes and the girls [[giggle]]." },
+      { id: "giggle", img: "cc-giggle", t: "Mr Brown sneezes and the girls [[giggle]]." },
       { id: "hairy", t: "The coconut is brown and [[hairy]]." },
-      { id: "delicious", img: "face-savoring-food", t: "Mmm, the mango looks [[delicious]]!" },
+      { id: "delicious", img: "cc-delicious", t: "Mmm, the mango looks [[delicious]]!" },
       { id: "case", t: "Anya buys the pineapple just in [[case]]." },
-      { id: "heavy", img: "person-lifting-weights", t: "The basket is very [[heavy]]." }
+      { id: "heavy", img: "cc-heavy", t: "The basket is very [[heavy]]." }
     ] },
   { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово.", ids: ["shopkeeper", "fresh", "counter", "giggle", "hairy", "delicious", "heavy"] },
   { type: "write", title: "Напиши по-английски", short: "Пишем", instr: "Прочитай перевод и напиши слово по-английски. Забыл — вернись к карточкам." }

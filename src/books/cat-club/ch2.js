@@ -6,14 +6,14 @@
 // TABS: book
 const META = { ls: "s4-cat-club-ch2" };
 const P = [
-  { id: "recipe", phrase: "recipe", ru: "рецепт", img: "open-book" },
-  { id: "ingredients", phrase: "ingredients", ru: "ингредиенты", img: "flour butter" },
-  { id: "fridge", phrase: "fridge", ru: "холодильник" },
-  { id: "jar", phrase: "jar", ru: "банка", img: "jar" },
-  { id: "empty", phrase: "empty", ru: "пустой" },
-  { id: "list", phrase: "shopping list", ru: "список покупок", img: "memo" },
-  { id: "watch", phrase: "watch", ru: "наблюдать", img: "eyes" },
-  { id: "quiet", phrase: "quiet", ru: "тихий", img: "muted-speaker" }
+  { id: "recipe", phrase: "recipe", ru: "рецепт", img: "cc-recipe" },
+  { id: "ingredients", phrase: "ingredients", ru: "ингредиенты", img: "cc-ingredients" },
+  { id: "fridge", phrase: "fridge", ru: "холодильник", img: "cc-fridge" },
+  { id: "jar", phrase: "jar", ru: "банка", img: "cc-jar" },
+  { id: "empty", phrase: "empty", ru: "пустой", img: "cc-empty" },
+  { id: "list", phrase: "shopping list", ru: "список покупок", img: "cc-list" },
+  { id: "watch", phrase: "watch", ru: "наблюдать", img: "cc-watch" },
+  { id: "quiet", phrase: "quiet", ru: "тихий", img: "cc-quiet" }
 ];
 P.forEach(p => { p.en = p.ru; });
 const DRILLS = [
@@ -47,37 +47,37 @@ const DRILLS = [
     ] },
   { type: "gaps", title: "Новые предложения", short: "Предложения", instr: "Это уже не из книжки! Прочитай и выбери подходящее слово.",
     items: [
-      { id: "recipe", img: "open-book", t: "Let's look at the {{*recipe|fridge|jar}} for pancakes." },
-      { id: "ingredients", img: "flour butter", t: "Eggs, milk and flour are the {{*ingredients|recipes|jars}} for pancakes." },
+      { id: "recipe", img: "cc-recipe", t: "Let's look at the {{*recipe|fridge|jar}} for pancakes." },
+      { id: "ingredients", img: "cc-ingredients", t: "Eggs, milk and flour are the {{*ingredients|recipes|jars}} for pancakes." },
       { id: "fridge", t: "The milk is cold. It is in the {{*fridge|jar|recipe}}." },
-      { id: "jar", img: "jar", t: "There is jam in the {{*jar|fridge|recipe}}." },
+      { id: "jar", img: "cc-jar", t: "There is jam in the {{*jar|fridge|recipe}}." },
       { id: "empty", t: "My glass is {{*empty|quiet|fresh}}. Can I have some more juice?" },
-      { id: "list", img: "memo", t: "Let's go to the shop. Where is the {{*shopping list|recipe|fridge}}?" },
-      { id: "watch", img: "eyes", t: "I like to {{*watch|empty|quiet}} the birds in the park." },
-      { id: "quiet", img: "muted-speaker", t: "Be {{*quiet|empty|watch}}, please! Dad is sleeping." }
+      { id: "list", img: "cc-list", t: "Let's go to the shop. Where is the {{*shopping list|recipe|fridge}}?" },
+      { id: "watch", img: "cc-watch", t: "I like to {{*watch|empty|quiet}} the birds in the park." },
+      { id: "quiet", img: "cc-quiet", t: "Be {{*quiet|empty|watch}}, please! Dad is sleeping." }
     ] },
   { type: "order", title: "Собери фразу", short: "Фразы", instr: "Нажимай на слова по порядку.",
     items: [
       { id: "empty", q: "Банка пустая.", s: "The jar is empty." },
-      { id: "ingredients", img: "flour butter", q: "Что нам нужно?", s: "What do we need?" },
+      { id: "ingredients", img: "cc-ingredients", q: "Что нам нужно?", s: "What do we need?" },
       { id: "fridge", q: "В холодильнике есть масло.", s: "There is some butter in the fridge." },
-      { id: "watch", img: "eyes", q: "Кошки наблюдают за девочками.", s: "The cats watch the girls." },
-      { id: "quiet", img: "muted-speaker", q: "Они очень тихие.", s: "They are very quiet." },
-      { id: "recipe", img: "open-book", q: "Вот рецепт!", s: "Here is the recipe!" },
-      { id: "list", img: "memo", q: "Вероника пишет список покупок.", s: "Veronika writes a shopping list." },
-      { id: "jar", img: "jar", q: "Полина открывает банку.", s: "Polina opens the jar." }
+      { id: "watch", img: "cc-watch", q: "Кошки наблюдают за девочками.", s: "The cats watch the girls." },
+      { id: "quiet", img: "cc-quiet", q: "Они очень тихие.", s: "They are very quiet." },
+      { id: "recipe", img: "cc-recipe", q: "Вот рецепт!", s: "Here is the recipe!" },
+      { id: "list", img: "cc-list", q: "Вероника пишет список покупок.", s: "Veronika writes a shopping list." },
+      { id: "jar", img: "cc-jar", q: "Полина открывает банку.", s: "Polina opens the jar." }
     ] },
   { type: "gaps", title: "Впиши слово", short: "Впиши", instr: "Выбери слово из рамки и впиши его в предложение.",
     bank: ["empty", "fridge", "ingredients", "jar", "quiet", "recipe", "shopping list", "watch"],
     items: [
-      { id: "recipe", img: "open-book", t: "A lemon cake! Here is the [[recipe]]!" },
-      { id: "ingredients", img: "flour butter", t: "Flour, butter, sugar — these are the [[ingredients]]." },
+      { id: "recipe", img: "cc-recipe", t: "A lemon cake! Here is the [[recipe]]!" },
+      { id: "ingredients", img: "cc-ingredients", t: "Flour, butter, sugar — these are the [[ingredients]]." },
       { id: "fridge", t: "Put the butter in the [[fridge]], please." },
-      { id: "jar", img: "jar", t: "Can you open the sugar [[jar]]?" },
+      { id: "jar", img: "cc-jar", t: "Can you open the sugar [[jar]]?" },
       { id: "empty", t: "Oh no! The jar is [[empty]]!" },
-      { id: "list", img: "memo", t: "Sugar, two lemons — it's our [[shopping list]]." },
-      { id: "watch", img: "eyes", t: "The cats sit and [[watch]] the girls." },
-      { id: "quiet", img: "muted-speaker", t: "Shhh! Be [[quiet]]!" }
+      { id: "list", img: "cc-list", t: "Sugar, two lemons — it's our [[shopping list]]." },
+      { id: "watch", img: "cc-watch", t: "The cats sit and [[watch]] the girls." },
+      { id: "quiet", img: "cc-quiet", t: "Shhh! Be [[quiet]]!" }
     ] },
   { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово.", ids: ["recipe", "ingredients", "fridge", "jar", "empty", "watch", "quiet"] },
   { type: "write", title: "Напиши по-английски", short: "Пишем", instr: "Прочитай перевод и напиши слово по-английски. Забыл — вернись к карточкам." }
