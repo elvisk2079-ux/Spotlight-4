@@ -313,14 +313,14 @@ const DRILLS = [
   { type: "meaning", title: "Как это по-английски?", short: "Перевод", instr: "Прочитай слово по-русски и выбери английское." },
   { type: "gaps", title: "Вспомни главу 2", short: "История", keepOrder: true, layout: "text", pic: "🍋📖", story: "Chapter 2. The Empty Jar", instr: "Прочитай кусочки из главы и выбери слово.",
     items: [
-      { id: "recipe", t: "Polina has got a big book of {{*recipes|calendars|paws}}. \"Here it is! A lemon cake!\"" },
-      { id: "ingredients", t: "Flour, butter, sugar and two lemons. These are the {{*ingredients|shopkeepers|ceilings}}." },
-      { id: "fridge", t: "There is a lot of flour. There is some butter in the {{*fridge|basket|calendar}}." },
-      { id: "jar", t: "Polina takes the sugar {{*jar|tail|idea}} and opens it." },
-      { id: "empty", t: "It is {{*empty|heavy|golden}}! There is no sugar!" },
-      { id: "list", t: "Veronika writes a {{*shopping list|recipe|secret}}: sugar, two lemons." },
-      { id: "watch", t: "The cats sit on the window. They {{*watch|bake|cut}} the girls." },
-      { id: "quiet", t: "They are very {{*quiet|hairy|delicious}}. Too quiet..." }
+      { id: "recipe", img: "cc-recipe", t: "Polina has got a big book of {{*recipes|calendars|paws}}. \"Here it is! A lemon cake!\"" },
+      { id: "ingredients", img: "cc-ingredients", t: "Flour, butter, sugar and two lemons. These are the {{*ingredients|shopkeepers|ceilings}}." },
+      { id: "fridge", img: "cc-fridge", t: "There is a lot of flour. There is some butter in the {{*fridge|basket|calendar}}." },
+      { id: "jar", img: "cc-jar", t: "Polina takes the sugar {{*jar|tail|idea}} and opens it." },
+      { id: "empty", img: "cc-empty", t: "It is {{*empty|heavy|golden}}! There is no sugar!" },
+      { id: "list", img: "cc-list", t: "Veronika writes a {{*shopping list|recipe|secret}}: sugar, two lemons." },
+      { id: "watch", img: "cc-watch", t: "The cats sit on the window. They {{*watch|bake|cut}} the girls." },
+      { id: "quiet", img: "cc-quiet", t: "They are very {{*quiet|hairy|delicious}}. Too quiet..." }
     ] },
   { type: "tf", title: "Верно или неверно?", short: "Верно?", instr: "Вспомни главу 2. Это верно или неверно?",
     items: [
@@ -337,18 +337,18 @@ const DRILLS = [
     items: [
       { id: "recipe", img: "cc-recipe", t: "Let's look at the {{*recipe|fridge|jar}} for pancakes." },
       { id: "ingredients", img: "cc-ingredients", t: "Eggs, milk and flour are the {{*ingredients|recipes|jars}} for pancakes." },
-      { id: "fridge", t: "The milk is cold. It is in the {{*fridge|jar|recipe}}." },
+      { id: "fridge", img: "cc-fridge", t: "The milk is cold. It is in the {{*fridge|jar|recipe}}." },
       { id: "jar", img: "cc-jar", t: "There is jam in the {{*jar|fridge|recipe}}." },
-      { id: "empty", t: "My glass is {{*empty|quiet|fresh}}. Can I have some more juice?" },
+      { id: "empty", img: "cc-empty", t: "My glass is {{*empty|quiet|fresh}}. Can I have some more juice?" },
       { id: "list", img: "cc-list", t: "Let's go to the shop. Where is the {{*shopping list|recipe|fridge}}?" },
       { id: "watch", img: "cc-watch", t: "I like to {{*watch|empty|quiet}} the birds in the park." },
       { id: "quiet", img: "cc-quiet", t: "Be {{*quiet|empty|watch}}, please! Dad is sleeping." }
     ] },
   { type: "order", title: "Собери фразу", short: "Фразы", instr: "Нажимай на слова по порядку.",
     items: [
-      { id: "empty", q: "Банка пустая.", s: "The jar is empty." },
+      { id: "empty", img: "cc-empty", q: "Банка пустая.", s: "The jar is empty." },
       { id: "ingredients", img: "cc-ingredients", q: "Что нам нужно?", s: "What do we need?" },
-      { id: "fridge", q: "В холодильнике есть масло.", s: "There is some butter in the fridge." },
+      { id: "fridge", img: "cc-fridge", q: "В холодильнике есть масло.", s: "There is some butter in the fridge." },
       { id: "watch", img: "cc-watch", q: "Кошки наблюдают за девочками.", s: "The cats watch the girls." },
       { id: "quiet", img: "cc-quiet", q: "Они очень тихие.", s: "They are very quiet." },
       { id: "recipe", img: "cc-recipe", q: "Вот рецепт!", s: "Here is the recipe!" },
@@ -360,9 +360,9 @@ const DRILLS = [
     items: [
       { id: "recipe", img: "cc-recipe", t: "A lemon cake! Here is the [[recipe]]!" },
       { id: "ingredients", img: "cc-ingredients", t: "Flour, butter, sugar — these are the [[ingredients]]." },
-      { id: "fridge", t: "Put the butter in the [[fridge]], please." },
+      { id: "fridge", img: "cc-fridge", t: "Put the butter in the [[fridge]], please." },
       { id: "jar", img: "cc-jar", t: "Can you open the sugar [[jar]]?" },
-      { id: "empty", t: "Oh no! The jar is [[empty]]!" },
+      { id: "empty", img: "cc-empty", t: "Oh no! The jar is [[empty]]!" },
       { id: "list", img: "cc-list", t: "Sugar, two lemons — it's our [[shopping list]]." },
       { id: "watch", img: "cc-watch", t: "The cats sit and [[watch]] the girls." },
       { id: "quiet", img: "cc-quiet", t: "Shhh! Be [[quiet]]!" }

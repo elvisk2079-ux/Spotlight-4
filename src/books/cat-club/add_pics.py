@@ -14,7 +14,17 @@ for f in sorted(glob.glob(os.path.join(sys.argv[1], '*.png'))):
     name = os.path.splitext(os.path.basename(f))[0].lower(); wid = ALIAS.get(name, name)
     line = re.search(r'\{ id: "%s", phrase: "([^"]*)", ru: "([^"]*)"(?:, img: "([^"]*)")? \}' % re.escape(wid), texts[packs[0]] + ''.join(texts.values()))
     if not line: print('?? no word for', name); continue
-    im = Image.open(f).convert('RGBA'); im.thumbnail((420, 420), Image.LANCZOS)
+    im = Image.open(f).convert('RGBA')
+    # trim empty margins (transparent or near-white), keep ~6% padding, square canvas
+    from PIL import ImageChops
+    bg = Image.new('RGBA', im.size, (255, 255, 255, 255))
+    flat = Image.alpha_composite(bg, im).convert('RGB')
+    diff = ImageChops.difference(flat, Image.new('RGB', im.size, (255, 255, 255))).convert('L').point(lambda v: 255 if v > 18 else 0)
+    box = diff.getbbox()
+    if box:
+        im = im.crop(box); side = int(max(im.size) * 1.12)
+        sq = Image.new('RGBA', (side, side), (0, 0, 0, 0)); sq.paste(im, ((side - im.width) // 2, (side - im.height) // 2)); im = sq
+    im.thumbnail((420, 420), Image.LANCZOS)
     im.save(os.path.join(assets, wid + '.webp'), 'WEBP', quality=85, method=6)  # keeps transparency
     key = 'cc-' + wid
     raster[key] = f'<img src="../assets/cat-club/{wid}.webp" alt="{line.group(1)}" loading="lazy">'

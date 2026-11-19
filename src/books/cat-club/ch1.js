@@ -24,13 +24,13 @@ const DRILLS = [
   { type: "meaning", title: "Как это по-английски?", short: "Перевод", instr: "Прочитай слово по-русски и выбери английское." },
   { type: "gaps", title: "Вспомни главу 1", short: "История", keepOrder: true, layout: "text", pic: "🐱🐱🐱", story: "Chapter 1. The Cat Club", instr: "Прочитай кусочки из главы и выбери слово.",
     items: [
-      { id: "group", t: "\"We are not just a {{*group|recipe|ceiling}},\" says Polina. \"We are the Cat Club!\"" },
-      { id: "sometimes", t: "The cats sit on the books. {{*Sometimes|Of course|Under}} they sleep on the homework!" },
-      { id: "calendar", t: "Veronika looks at the {{*calendar|fridge|oven}} on the wall. There is a big red heart on Saturday." },
-      { id: "whisper", t: "\"Look! Saturday is our teacher's birthday!\" she {{*whispers|sneezes|purrs}}." },
-      { id: "surprise", t: "\"Let's make a {{*surprise|mess|counter}}!\" says Anya." },
-      { id: "bake", t: "\"Let's {{*bake|wash|push}} a cake!\" says Polina." },
-      { id: "secret", t: "Shhh... It's a {{*secret|spoon|tail}}!" }
+      { id: "group", img: "cc-group", t: "\"We are not just a {{*group|recipe|ceiling}},\" says Polina. \"We are the Cat Club!\"" },
+      { id: "sometimes", img: "cc-sometimes", t: "The cats sit on the books. {{*Sometimes|Of course|Under}} they sleep on the homework!" },
+      { id: "calendar", img: "cc-calendar", t: "Veronika looks at the {{*calendar|fridge|oven}} on the wall. There is a big red heart on Saturday." },
+      { id: "whisper", img: "cc-whisper", t: "\"Look! Saturday is our teacher's birthday!\" she {{*whispers|sneezes|purrs}}." },
+      { id: "surprise", img: "cc-surprise", t: "\"Let's make a {{*surprise|mess|counter}}!\" says Anya." },
+      { id: "bake", img: "cc-bake", t: "\"Let's {{*bake|wash|push}} a cake!\" says Polina." },
+      { id: "secret", img: "cc-secret", t: "Shhh... It's a {{*secret|spoon|tail}}!" }
     ] },
   { type: "tf", title: "Верно или неверно?", short: "Верно?", instr: "Вспомни главу 1. Это верно или неверно?",
     items: [
@@ -45,7 +45,7 @@ const DRILLS = [
   { type: "gaps", title: "Новые предложения", short: "Предложения", instr: "Это уже не из книжки! Прочитай и выбери подходящее слово.",
     items: [
       { id: "group", img: "cc-group", t: "Our class is a big {{*group|secret|calendar}}." },
-      { id: "sometimes", t: "I {{*sometimes|whisper|bake}} play football. Not every day." },
+      { id: "sometimes", img: "cc-sometimes", t: "I {{*sometimes|whisper|bake}} play football. Not every day." },
       { id: "calendar", img: "cc-calendar", t: "Look at the {{*calendar|surprise|group}}! Today is Monday." },
       { id: "whisper", img: "cc-whisper", t: "Shhh! Please {{*whisper|bake|sometimes}}. The baby is sleeping." },
       { id: "surprise", img: "cc-surprise", t: "Happy birthday! Here is a {{*surprise|calendar|group}} for you!" },
@@ -58,7 +58,7 @@ const DRILLS = [
       { id: "secret", img: "cc-secret", q: "Это секрет!", s: "It's a secret!" },
       { id: "surprise", img: "cc-surprise", q: "Давайте сделаем сюрприз!", s: "Let's make a surprise!" },
       { id: "group", img: "cc-group", q: "Мы не просто группа.", s: "We are not just a group." },
-      { id: "sometimes", q: "Иногда они спят на домашнем задании.", s: "Sometimes they sleep on the homework." },
+      { id: "sometimes", img: "cc-sometimes", q: "Иногда они спят на домашнем задании.", s: "Sometimes they sleep on the homework." },
       { id: "calendar", img: "cc-calendar", q: "Посмотри на календарь!", s: "Look at the calendar!" },
       { id: "whisper", img: "cc-whisper", q: "Она шепчет.", s: "She whispers." }
     ] },
@@ -66,7 +66,7 @@ const DRILLS = [
     bank: ["bake", "calendar", "group", "secret", "sometimes", "surprise", "whispers"],
     items: [
       { id: "group", img: "cc-group", t: "The girls are a [[group]] of friends." },
-      { id: "sometimes", t: "The cats [[sometimes]] sleep on the books." },
+      { id: "sometimes", img: "cc-sometimes", t: "The cats [[sometimes]] sleep on the books." },
       { id: "calendar", img: "cc-calendar", t: "There is a red heart on the [[calendar]]." },
       { id: "whisper", img: "cc-whisper", t: "Veronika [[whispers]]: \"It's our teacher's birthday!\"" },
       { id: "surprise", img: "cc-surprise", t: "Let's make a [[surprise]]!" },
