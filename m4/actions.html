@@ -302,9 +302,24 @@ const P = [
   { id: "play", phrase: "play", ru: "играть", img: "soccer-ball" }
 ];
 const DRILLS = [
-  { type: "pic", title: "Что они делают?", short: "Картинки", instr: "Посмотри на картинку и выбери глагол." },
-  { type: "listenpic", title: "Послушай и найди", short: "Слушаем", instr: "Нажми 🔊, послушай слово и нажми на картинку." },
+  { type: "pick", title: "Прочитай и найди", short: "Читаем", instr: "Прочитай глагол и нажми на нужную картинку." },
   { type: "match", title: "Найди пару", short: "Пары", instr: "Нажми на английское слово, потом на перевод." },
+  { type: "mcq", title: "Переведи на английский", short: "Перевод →", instr: "Прочитай слово по-русски и выбери перевод.",
+    items: [
+      { id: "climb", q: "лазить, залезать", o: ["climb", "swim", "cry", "sing"] },
+      { id: "swim", q: "плавать", o: ["swim", "fly", "clap", "run"] },
+      { id: "jump", q: "прыгать", o: ["jump", "sleep", "eat", "laugh"] },
+      { id: "run", q: "бегать", o: ["run", "play", "climb", "cry"] },
+      { id: "fly", q: "летать", o: ["fly", "swim", "sing", "jump"] },
+      { id: "clap", q: "хлопать", o: ["clap", "run", "sleep", "fly"] },
+      { id: "eat", q: "есть, кушать", o: ["eat", "cry", "climb", "play"] },
+      { id: "sing", q: "петь", o: ["sing", "jump", "swim", "laugh"] },
+      { id: "sleep", q: "спать", o: ["sleep", "clap", "run", "eat"] },
+      { id: "laugh", q: "смеяться", o: ["laugh", "fly", "climb", "sing"] },
+      { id: "cry", q: "плакать", o: ["cry", "play", "jump", "swim"] },
+      { id: "play", q: "играть", o: ["play", "sleep", "fly", "run"] }
+    ] },
+  { type: "en2ru", title: "Переведи на русский", short: "Перевод ←", instr: "Прочитай слово по-английски и выбери перевод." },
   { type: "gaps", title: "Кто что умеет?", short: "Умеет", instr: "Что умеет это животное? Выбери глагол.",
     items: [
       { id: "climb", img: "monkey", t: "Monkeys {{*climb|fly|swim}} trees." },

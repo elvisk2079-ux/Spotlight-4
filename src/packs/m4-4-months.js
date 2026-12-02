@@ -20,7 +20,7 @@ const P = [
 ];
 const DRILLS = [
   { type: "match", title: "Найди пару", short: "Пары", instr: "Нажми на английское слово, потом на перевод." },
-  { type: "listen", title: "Послушай и выбери", short: "Слушаем", instr: "Нажми 🔊, послушай месяц и выбери перевод." },
+  { type: "en2ru", title: "Переведи на русский", short: "Перевод", instr: "Прочитай месяц по-английски и выбери перевод." },
   { type: "mcq", title: "Что идёт дальше?", short: "Порядок", instr: "Какой месяц идёт следующим?",
     items: [
       { id: "feb", q: "January → …", o: ["February", "March", "December"] },

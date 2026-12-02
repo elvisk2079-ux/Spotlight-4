@@ -300,9 +300,22 @@ const P = [
   { id: "zookeeper", phrase: "zoo keeper", ru: "смотритель зоопарка", img: "man-farmer" }
 ];
 const DRILLS = [
-  { type: "pic", title: "Что на табличке?", short: "Знаки", instr: "Посмотри на картинку и выбери фразу." },
+  { type: "pick", title: "Прочитай и найди", short: "Читаем", instr: "Прочитай фразу и нажми на нужную картинку." },
   { type: "match", title: "Найди пару", short: "Пары", instr: "Нажми на английскую фразу, потом на перевод.", size: 5 },
-  { type: "listenpic", title: "Послушай и найди", short: "Слушаем", instr: "Нажми 🔊, послушай фразу и нажми на картинку." },
+  { type: "mcq", title: "Переведи на английский", short: "Перевод →", instr: "Прочитай фразу по-русски и выбери перевод.",
+    items: [
+      { id: "feed", q: "кормить животных", o: ["feed the animals", "ride bikes", "play loud music", "put your rubbish in the bin"] },
+      { id: "ride", q: "кататься на велосипеде", o: ["ride bikes", "feed the animals", "run", "ticket"] },
+      { id: "music", q: "включать громкую музыку", o: ["play loud music", "leave your pets at home", "rubbish", "rules"] },
+      { id: "pets", q: "оставлять питомцев дома", o: ["leave your pets at home", "feed the animals", "zoo keeper", "ticket"] },
+      { id: "bin", q: "выбрасывать мусор в урну", o: ["put your rubbish in the bin", "ride bikes", "run", "rules"] },
+      { id: "run", q: "бегать", o: ["run", "ride bikes", "feed the animals", "rubbish"] },
+      { id: "rubbish", q: "мусор", o: ["rubbish", "ticket", "rules", "zoo keeper"] },
+      { id: "ticket", q: "билет", o: ["ticket", "rubbish", "rules", "run"] },
+      { id: "rules", q: "правила", o: ["rules", "ticket", "zoo keeper", "rubbish"] },
+      { id: "zookeeper", q: "смотритель зоопарка", o: ["zoo keeper", "rules", "ticket", "run"] }
+    ] },
+  { type: "en2ru", title: "Переведи на русский", short: "Перевод ←", instr: "Прочитай фразу по-английски и выбери перевод." },
   { type: "sort", title: "Можно или нельзя?", short: "Можно?", instr: "Посмотри на знак. Это нужно делать или нельзя?",
     buckets: ["✅ You must …", "🚫 You mustn't …"],
     items: [
@@ -335,7 +348,6 @@ const DRILLS = [
       { id: "pets", img: "dog-face house", q: "Оставляй питомцев дома.", s: "Leave your pets at home." },
       { id: "music", img: "speaker-high-volume !no", q: "Не включай громкую музыку!", s: "Do not play loud music!" }
     ] },
-  { type: "ru2en", title: "Выбери по-английски", short: "Рус → Англ", instr: "Прочитай по-русски и нажми на английскую фразу." },
   { type: "write", title: "Напиши слово", short: "Пишем", instr: "Напиши слово по-английски.", ids: ["run", "rubbish", "ticket", "rules", "zookeeper"] }
 ];
 

@@ -18,9 +18,36 @@ const P = [
   { id: "amazing", phrase: "amazing", ru: "удивительный", img: "star-struck" }
 ];
 const DRILLS = [
-  { type: "pic", title: "Какое слово подходит?", short: "Картинки", instr: "Посмотри на картинку и выбери слово." },
   { type: "match", title: "Найди пару", short: "Пары", instr: "Нажми на английское слово, потом на перевод." },
-  { type: "listen", title: "Послушай и выбери перевод", short: "Слушаем", instr: "Нажми 🔊, послушай слово и выбери перевод." },
+  { type: "sort", title: "Внешность или характер?", short: "Группы", instr: "Это слово про внешность животного или про характер?",
+    buckets: ["🦒 Внешность", "😄 Характер"],
+    items: [
+      { id: "tall", t: "tall", b: 0 },
+      { id: "short", t: "short", b: 0 },
+      { id: "big", t: "big", b: 0 },
+      { id: "small", t: "small", b: 0 },
+      { id: "long", t: "long", b: 0 },
+      { id: "fat", t: "fat", b: 0 },
+      { id: "funny", t: "funny", b: 1 },
+      { id: "silly", t: "silly", b: 1 },
+      { id: "clever", t: "clever", b: 1 },
+      { id: "lazy", t: "lazy", b: 1 },
+      { id: "amazing", t: "amazing", b: 1 }
+    ] },
+  { type: "mcq", title: "Переведи на английский", short: "Перевод →", instr: "Прочитай слово по-русски и выбери перевод.",
+    items: [
+      { id: "tall", q: "высокий", o: ["tall", "lazy", "fat", "small"] },
+      { id: "short", q: "низкий, невысокий", o: ["short", "big", "clever", "long"] },
+      { id: "big", q: "большой", o: ["big", "short", "silly", "amazing"] },
+      { id: "small", q: "маленький", o: ["small", "tall", "fat", "funny"] },
+      { id: "long", q: "длинный", o: ["long", "clever", "big", "lazy"] },
+      { id: "fat", q: "толстый", o: ["fat", "silly", "tall", "small"] },
+      { id: "funny", q: "смешной, забавный", o: ["funny", "long", "big", "lazy"] },
+      { id: "silly", q: "глупенький, дурашливый", o: ["silly", "amazing", "short", "tall"] },
+      { id: "clever", q: "умный", o: ["clever", "fat", "funny", "small"] },
+      { id: "lazy", q: "ленивый", o: ["lazy", "tall", "clever", "big"] },
+      { id: "amazing", q: "удивительный", o: ["amazing", "short", "silly", "long"] }
+    ] },
   { type: "gaps", title: "Наоборот!", short: "Наоборот", instr: "Выбери слово с противоположным значением.",
     items: [
       { id: "tall", img: "giraffe", t: "A giraffe is not short. It is {{*tall|lazy|funny}}." },

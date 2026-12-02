@@ -302,9 +302,23 @@ const P = [
   { id: "omnivore", phrase: "omnivore", ru: "всеядное животное", img: "bear fish" }
 ];
 const DRILLS = [
-  { type: "pic", title: "Что на картинке?", short: "Картинки", instr: "Посмотри на картинку и выбери слово." },
+  { type: "pick", title: "Прочитай и найди", short: "Читаем", instr: "Прочитай слово и нажми на нужную картинку." },
   { type: "match", title: "Найди пару", short: "Пары", instr: "Нажми на английское слово, потом на перевод." },
-  { type: "listen", title: "Послушай и выбери перевод", short: "Слушаем", instr: "Нажми 🔊, послушай слово и выбери перевод." },
+  { type: "mcq", title: "Переведи на английский", short: "Перевод →", instr: "Прочитай слово по-русски и выбери перевод.",
+    items: [
+      { id: "zoo", q: "зоопарк", o: ["zoo", "meat", "ticket", "plant"] },
+      { id: "lunchtime", q: "время обеда", o: ["lunchtime", "journey", "suitcase", "herbivore"] },
+      { id: "cookery", q: "кулинарная книга", o: ["cookery book", "passport", "ticket", "omnivore"] },
+      { id: "journey", q: "путешествие", o: ["journey", "lunchtime", "meat", "carnivore"] },
+      { id: "passport", q: "паспорт", o: ["passport", "suitcase", "plant", "zoo"] },
+      { id: "suitcase", q: "чемодан", o: ["suitcase", "ticket", "journey", "meat"] },
+      { id: "ticket", q: "билет", o: ["ticket", "plant", "passport", "zoo"] },
+      { id: "plant", q: "растение", o: ["plant", "meat", "suitcase", "journey"] },
+      { id: "meat", q: "мясо", o: ["meat", "plant", "zoo", "ticket"] },
+      { id: "herbivore", q: "травоядное животное", o: ["herbivore", "carnivore", "omnivore", "zoo"] },
+      { id: "carnivore", q: "плотоядное (хищник)", o: ["carnivore", "herbivore", "omnivore", "meat"] },
+      { id: "omnivore", q: "всеядное животное", o: ["omnivore", "herbivore", "carnivore", "plant"] }
+    ] },
   { type: "sort", title: "Кто что ест?", short: "Еда зверей", instr: "Herbivore ест растения, carnivore — мясо, omnivore — и то и другое. Куда отнести животное?",
     buckets: ["🌿 herbivore", "🥩 carnivore", "🍎🥩 omnivore"],
     items: [
