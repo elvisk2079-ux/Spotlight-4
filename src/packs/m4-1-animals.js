@@ -20,10 +20,42 @@ const P = [
   { id: "koala", phrase: "koala", ru: "коала", img: "koala" }
 ];
 const DRILLS = [
-  { type: "listenpic", title: "Послушай и найди", short: "Слушаем", instr: "Нажми 🔊, послушай слово и нажми на нужную картинку." },
-  { type: "pic", title: "Кто это?", short: "Кто это?", instr: "Посмотри на картинку и выбери слово." },
   { type: "pick", title: "Прочитай и найди", short: "Читаем", instr: "Прочитай слово и нажми на нужную картинку." },
   { type: "match", title: "Найди пару", short: "Пары", instr: "Нажми на английское слово, потом на перевод." },
+  { type: "sort", title: "На суше или в море?", short: "Группы", instr: "Где живёт это животное — на суше или в море?",
+    buckets: ["🐘 На суше", "🌊 В море"],
+    items: [
+      { id: "giraffe", t: "giraffe", b: 0 },
+      { id: "elephant", t: "elephant", b: 0 },
+      { id: "hippo", t: "hippo", b: 0 },
+      { id: "crocodile", t: "crocodile", b: 0 },
+      { id: "monkey", t: "monkey", b: 0 },
+      { id: "lizard", t: "lizard", b: 0 },
+      { id: "panda", t: "panda", b: 0 },
+      { id: "parrot", t: "parrot", b: 0 },
+      { id: "kangaroo", t: "kangaroo", b: 0 },
+      { id: "koala", t: "koala", b: 0 },
+      { id: "dolphin", t: "dolphin", b: 1 },
+      { id: "whale", t: "whale", b: 1 },
+      { id: "seal", t: "seal", b: 1 }
+    ] },
+  { type: "mcq", title: "Переведи на английский", short: "Перевод →", instr: "Прочитай слово по-русски и выбери перевод.",
+    items: [
+      { id: "giraffe", q: "жираф", o: ["giraffe", "monkey", "koala", "whale"] },
+      { id: "monkey", q: "обезьяна", o: ["monkey", "seal", "parrot", "hippo"] },
+      { id: "dolphin", q: "дельфин", o: ["dolphin", "lizard", "panda", "elephant"] },
+      { id: "seal", q: "тюлень", o: ["seal", "giraffe", "crocodile", "kangaroo"] },
+      { id: "lizard", q: "ящерица", o: ["lizard", "whale", "koala", "monkey"] },
+      { id: "whale", q: "кит", o: ["whale", "hippo", "parrot", "dolphin"] },
+      { id: "hippo", q: "бегемот", o: ["hippo", "crocodile", "giraffe", "seal"] },
+      { id: "crocodile", q: "крокодил", o: ["crocodile", "panda", "kangaroo", "lizard"] },
+      { id: "elephant", q: "слон", o: ["elephant", "koala", "monkey", "whale"] },
+      { id: "panda", q: "панда", o: ["panda", "dolphin", "hippo", "giraffe"] },
+      { id: "parrot", q: "попугай", o: ["parrot", "seal", "elephant", "crocodile"] },
+      { id: "kangaroo", q: "кенгуру", o: ["kangaroo", "lizard", "whale", "panda"] },
+      { id: "koala", q: "коала", o: ["koala", "giraffe", "dolphin", "hippo"] }
+    ] },
+  { type: "en2ru", title: "Переведи на русский", short: "Перевод ←", instr: "Прочитай слово по-английски и выбери перевод." },
   { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово." },
   { type: "gaps", title: "Песня «Funny animals»", short: "Песня", keepOrder: true, instr: "Вспомни песню из учебника (стр. 58). Выбери животное.",
     items: [
