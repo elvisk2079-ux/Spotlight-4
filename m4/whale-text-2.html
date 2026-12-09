@@ -296,7 +296,8 @@ const META = { ls: "s4-m4-whale-2" };
 const P = [
   { id: "travels-more", phrase: "travels more", ru: "проплывает больше" },
   { id: "than", phrase: "than", ru: "чем" },
-  { id: "other-mammal", phrase: "other mammal", ru: "другое млекопитающее" },
+  { id: "other", phrase: "other", ru: "другой" },
+  { id: "mammal", phrase: "mammal", ru: "млекопитающее" },
   { id: "earth", phrase: "earth", ru: "земля" },
   { id: "need", phrase: "need", ru: "нуждаться (в чём-то)" },
   { id: "suitcases", phrase: "suitcases", ru: "чемоданы" },
@@ -311,7 +312,8 @@ const DRILLS = [
     items: [
       { id: "travels-more", t: "The Grey whale {{*travels more|swims faster|eats more}} miles than any other mammal on earth." },
       { id: "than", t: "The Grey whale travels more miles {{*than|and|or}} any other mammal on earth." },
-      { id: "other-mammal", t: "The Grey whale travels more miles than any {{*other mammal|other fish|bigger bird}} on earth." },
+      { id: "other", t: "The Grey whale travels more miles than any {{*other|bigger|smaller}} mammal on earth." },
+      { id: "mammal", t: "The Grey whale travels more miles than any other {{*mammal|fish|bird}} on earth." },
       { id: "earth", t: "The Grey whale travels more miles than any other mammal on {{*earth|land|water}}." },
       { id: "need", t: "They don't {{*need|want|forget}} tickets, passports or suitcases." },
       { id: "suitcases", t: "They don't need tickets, passports or {{*suitcases|snacks|maps}}." },
@@ -320,12 +322,12 @@ const DRILLS = [
     ] },
   { type: "order", title: "Собери предложение", short: "Фразы", instr: "Нажимай на слова по порядку, чтобы получилось предложение.",
     items: [
-      { id: "other-mammal", q: "Серый кит проплывает больше миль, чем любое другое млекопитающее на земле.", s: "The Grey whale travels more miles than any other mammal on earth." },
+      { id: "mammal", q: "Серый кит проплывает больше миль, чем любое другое млекопитающее на земле.", s: "The Grey whale travels more miles than any other mammal on earth." },
       { id: "suitcases", q: "Им не нужны билеты, паспорта или чемоданы.", s: "They don't need tickets, passports or suitcases." },
       { id: "whale-of-a-time", q: "Я уверена, что они отлично проводят время!", s: "I'm sure they have a whale of a time!" }
     ] },
-  { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово.", ids: ["than", "earth", "need", "suitcases"] },
-  { type: "write", title: "Напиши по-английски", short: "Пишем", instr: "Прочитай перевод и напиши слово или фразу.", ids: ["than", "earth", "need", "suitcases", "other-mammal"] }
+  { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово.", ids: ["than", "earth", "need", "suitcases", "other", "mammal"] },
+  { type: "write", title: "Напиши по-английски", short: "Пишем", instr: "Прочитай перевод и напиши слово или фразу.", ids: ["than", "earth", "need", "suitcases", "other", "mammal"] }
 ];
 
 /* ===== Drill engine (shared). Expects META, P, DRILLS defined before this script. ===== */
