@@ -6,7 +6,8 @@
 // TABS: whale
 const META = { ls: "s4-m4-whale-2" };
 const P = [
-  { id: "travels-more", phrase: "travels more", ru: "проплывает больше" },
+  { id: "travel", phrase: "travel", ru: "путешествовать, проплывать" },
+  { id: "more", phrase: "more", ru: "больше" },
   { id: "than", phrase: "than", ru: "чем" },
   { id: "other", phrase: "other", ru: "другой" },
   { id: "mammal", phrase: "mammal", ru: "млекопитающее" },
@@ -22,7 +23,8 @@ const DRILLS = [
   { type: "en2ru", title: "Переведи на русский", short: "Перевод ←", instr: "Прочитай по-английски и выбери перевод." },
   { type: "gaps", title: "Восстанови текст", short: "Текст", keepOrder: true, layout: "text", instr: "Вспомни текст «A Whale of a Time!» (стр. 63) и выбери нужное слово.",
     items: [
-      { id: "travels-more", t: "The Grey whale {{*travels more|swims faster|eats more}} miles than any other mammal on earth." },
+      { id: "travel", t: "The Grey whale {{*travels|swims|flies}} more miles than any other mammal on earth." },
+      { id: "more", t: "The Grey whale travels {{*more|fewer|less}} miles than any other mammal on earth." },
       { id: "than", t: "The Grey whale travels more miles {{*than|and|or}} any other mammal on earth." },
       { id: "other", t: "The Grey whale travels more miles than any {{*other|bigger|smaller}} mammal on earth." },
       { id: "mammal", t: "The Grey whale travels more miles than any other {{*mammal|fish|bird}} on earth." },
@@ -38,6 +40,6 @@ const DRILLS = [
       { id: "suitcases", q: "Им не нужны билеты, паспорта или чемоданы.", s: "They don't need tickets, passports or suitcases." },
       { id: "whale-of-a-time", q: "Я уверена, что они отлично проводят время!", s: "I'm sure they have a whale of a time!" }
     ] },
-  { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово.", ids: ["than", "earth", "need", "suitcases", "other", "mammal"] },
-  { type: "write", title: "Напиши по-английски", short: "Пишем", instr: "Прочитай перевод и напиши слово или фразу.", ids: ["than", "earth", "need", "suitcases", "other", "mammal"] }
+  { type: "letters", title: "Собери слово из букв", short: "Буквы", instr: "Нажимай на буквы по порядку, чтобы получилось слово.", ids: ["than", "earth", "need", "suitcases", "other", "mammal", "travel", "more"] },
+  { type: "write", title: "Напиши по-английски", short: "Пишем", instr: "Прочитай перевод и напиши слово или фразу.", ids: ["than", "earth", "need", "suitcases", "other", "mammal", "travel", "more"] }
 ];
