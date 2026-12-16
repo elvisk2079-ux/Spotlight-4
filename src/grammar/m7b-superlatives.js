@@ -32,19 +32,17 @@ const DRILLS = [
         ["bad → *the worst*", "плохой → худший"],
         ["✗ the goodest, ✗ the beautifulest, ✗ the most tall", "так нельзя!"] ] }
     ] },
-  { type: "sort", title: "Как образовать?", short: "Сортировка", instr: "Какое правило подходит для слова?",
-    buckets: ["the + -est", "the + -iest", "the most + слово", "особое слово"],
+  { type: "mcq", title: "Какое слово — превосходная степень?", short: "Выбор", instr: "Прочитай слово. Нажми на кнопку с превосходной степенью — «самый...».",
     items: [
-      { id: "est", t: "tall → the tallest", b: 0 },
-      { id: "est", t: "strong → the strongest", b: 0 },
-      { id: "est", t: "big → the biggest", b: 0 },
-      { id: "iest", t: "funny → the funniest", b: 1 },
-      { id: "iest", t: "happy → the happiest", b: 1 },
-      { id: "most", t: "interesting → the most interesting", b: 2 },
-      { id: "most", t: "difficult → the most difficult", b: 2 },
-      { id: "most", t: "beautiful → the most beautiful", b: 2 },
-      { id: "irr", t: "good → the best", b: 3 },
-      { id: "irr", t: "bad → the worst", b: 3 }
+      { id: "est", q: "tall", o: ["the tallest", "taller", "tall"] },
+      { id: "est", q: "strong", o: ["the strongest", "stronger", "strong"] },
+      { id: "est", q: "big", o: ["the biggest", "bigger", "big"] },
+      { id: "iest", q: "funny", o: ["the funniest", "funnier", "funny"] },
+      { id: "iest", q: "happy", o: ["the happiest", "happier", "happy"] },
+      { id: "most", q: "interesting", o: ["the most interesting", "more interesting", "interesting"] },
+      { id: "most", q: "difficult", o: ["the most difficult", "more difficult", "difficult"] },
+      { id: "irr", q: "good", o: ["the best", "better", "good"] },
+      { id: "irr", q: "bad", o: ["the worst", "worse", "bad"] }
     ] },
   { type: "gaps", title: "Самый...!", short: "Текст", layout: "text", instr: "Выбери правильную превосходную степень.",
     items: [
