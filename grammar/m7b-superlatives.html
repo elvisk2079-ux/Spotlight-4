@@ -245,16 +245,21 @@ body { font-size: 18px; }
 .tile { font-size: 18px; padding: 5px 12px; }
 .q { font-weight: 600; }
 .credits { padding-block: 0 40px; font-size: 12px; color: var(--muted); }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 4px; padding-bottom: 14px; }
+.tab { padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 14px; }
+.tab:hover { border-color: var(--accent); color: var(--accent); }
+.tab.on { background: var(--accent); border-color: var(--accent); color: #fff; }
 </style>
 </head>
 <body>
 <header class="hero wrap">
-  <a class="home" href="index.html">← Все темы</a>
+  <a class="home" href="index.html">← К книжке</a>
   <p class="eyebrow">Spotlight 4 Grammar · Module 7 · Unit 14a</p>
   <h1>The Best, The Most...!</h1>
   <p class="sub">Превосходная степень прилагательных: короткие слова (the tallest), особые слова (the best, the worst) и длинные слова (the most interesting). Много заданий.</p>
 </header>
-
+<nav class="tabs wrap" aria-label="Главы"><a class="tab" href="m4b-comparatives.html">Сравнительная</a><a class="tab on" href="m7b-superlatives.html">Превосходная</a><a class="tab" href="m4d-degrees-mixed.html">Вместе</a></nav>
 
 <div class="bar">
   <div class="wrap">
@@ -287,6 +292,7 @@ const PICS = {};
 // BOARD: Твои правила
 // LEAD: Каждый правильный ответ — одна точка. Все точки зелёные — правило усвоено. Красная рамка — повтори это правило.
 // HOME: index.html
+// TABS: degrees
 // HUB: the tallest, the funniest, the best, the worst, the most interesting
 const META = { ls: "s4g-m7-superlatives", cards: false, boardLabel: "Правила" };
 const P = [

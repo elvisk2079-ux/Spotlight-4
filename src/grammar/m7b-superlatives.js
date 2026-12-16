@@ -4,6 +4,7 @@
 // BOARD: Твои правила
 // LEAD: Каждый правильный ответ — одна точка. Все точки зелёные — правило усвоено. Красная рамка — повтори это правило.
 // HOME: index.html
+// TABS: degrees
 // HUB: the tallest, the funniest, the best, the worst, the most interesting
 const META = { ls: "s4g-m7-superlatives", cards: false, boardLabel: "Правила" };
 const P = [

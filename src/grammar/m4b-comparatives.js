@@ -4,6 +4,7 @@
 // BOARD: Твои правила
 // LEAD: Каждый правильный ответ — одна точка. Все точки зелёные — правило усвоено. Красная рамка — повтори это правило.
 // HOME: index.html
+// TABS: degrees
 // HUB: small → smaller than, big → bigger, funny → funnier, good → better, interesting → more interesting
 const META = { ls: "s4g-m4-comparatives", cards: false, boardLabel: "Правила" };
 const P = [
