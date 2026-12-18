@@ -38,22 +38,18 @@ const DRILLS = [
         ["bad → *worse*", "плохой → хуже"],
         ["✗ gooder, ✗ bader, ✗ more big, ✗ more tall", "так нельзя!"] ] }
     ] },
-  { type: "sort", title: "Как образовать?", short: "Сортировка", instr: "Какое правило подходит для слова?",
-    buckets: ["+ -er / -r", "удвоить букву", "-y → -ier", "more + слово", "особое слово"],
+  { type: "mcq", title: "Какое слово — сравнительная степень?", short: "Выбор", instr: "Прочитай слово. Нажми на кнопку со сравнительной степенью.",
     items: [
-      { id: "er", t: "tall → taller", b: 0 },
-      { id: "er", t: "long → longer", b: 0 },
-      { id: "e", t: "nice → nicer", b: 0 },
-      { id: "dbl", t: "big → bigger", b: 1 },
-      { id: "dbl", t: "fat → fatter", b: 1 },
-      { id: "ier", t: "funny → funnier", b: 2 },
-      { id: "ier", t: "lazy → lazier", b: 2 },
-      { id: "more", t: "interesting → more interesting", b: 3 },
-      { id: "more", t: "difficult → more difficult", b: 3 },
-      { id: "more", t: "popular → more popular", b: 3 },
-      { id: "more", t: "beautiful → more beautiful", b: 3 },
-      { id: "irr", t: "good → better", b: 4 },
-      { id: "irr", t: "bad → worse", b: 4 }
+      { id: "er", q: "small", o: ["smaller", "the smallest", "small"] },
+      { id: "er", q: "tall", o: ["taller", "the tallest", "tall"] },
+      { id: "dbl", q: "big", o: ["bigger", "the biggest", "big"] },
+      { id: "dbl", q: "fat", o: ["fatter", "the fattest", "fat"] },
+      { id: "e", q: "nice", o: ["nicer", "the nicest", "nice"] },
+      { id: "ier", q: "funny", o: ["funnier", "the funniest", "funny"] },
+      { id: "more", q: "interesting", o: ["more interesting", "the most interesting", "interesting"] },
+      { id: "more", q: "difficult", o: ["more difficult", "the most difficult", "difficult"] },
+      { id: "irr", q: "good", o: ["better", "the best", "good"] },
+      { id: "irr", q: "bad", o: ["worse", "the worst", "bad"] }
     ] },
   { type: "gaps", title: "Кто больше?", short: "Картинки", instr: "Посмотри на картинку и выбери слово.",
     items: [
