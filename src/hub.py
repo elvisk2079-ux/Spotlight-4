@@ -59,6 +59,11 @@ a.gram {{ margin-top: 8px; border-color: var(--accent); background: var(--accent
     <span class="t"><b>Spotlight 4 Grammar</b><span class="s">Правила по-русски, картинки и задания по каждому модулю</span></span>
     <span class="go" aria-hidden="true">→</span>
   </a>
+  <a class="row gram" href="winter-adventures/index.html">
+    <span class="n">❄</span>
+    <span class="t"><b>Winter Adventures</b><span class="s">Книжка для чтения — слова и задания по главам</span></span>
+    <span class="go" aria-hidden="true">→</span>
+  </a>
   {body}
   <div class="how">
     <h3>Как заниматься</h3>

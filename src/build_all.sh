@@ -9,7 +9,12 @@ for f in packs/*.js; do
 done
 for d in books/*/; do
   b=$(basename "$d"); mkdir -p ../$b
-  for f in "$d"*.js; do python3 engine/build.py "$f" "../$b/$(basename "$f" .js).html"; done
+  find "$d" -name '*.js' | while IFS= read -r f; do
+    rel=${f#"$d"}
+    out="../$b/${rel%.js}.html"
+    mkdir -p "$(dirname "$out")"
+    python3 engine/build.py "$f" "$out"
+  done
 done
 python3 book_hub.py
 python3 build_grammar.py
