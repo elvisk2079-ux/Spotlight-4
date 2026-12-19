@@ -61,5 +61,17 @@
   "cc-terrible": "<img src=\"../assets/cat-club/terrible.webp\" alt=\"terrible\" loading=\"lazy\">",
   "cc-under": "<img src=\"../assets/cat-club/under.webp\" alt=\"under\" loading=\"lazy\">",
   "cc-understand": "<img src=\"../assets/cat-club/understand.webp\" alt=\"understand\" loading=\"lazy\">",
-  "cc-wash": "<img src=\"../assets/cat-club/wash.webp\" alt=\"wash\" loading=\"lazy\">"
+  "cc-wash": "<img src=\"../assets/cat-club/wash.webp\" alt=\"wash\" loading=\"lazy\">",
+  "wa-cat": "<img src=\"../assets/winter-adventures/cat.webp\" alt=\"cat\" loading=\"lazy\">",
+  "wa-fall": "<img src=\"../assets/winter-adventures/fall.webp\" alt=\"fall\" loading=\"lazy\">",
+  "wa-freeze": "<img src=\"../assets/winter-adventures/freeze.webp\" alt=\"freeze\" loading=\"lazy\">",
+  "wa-frozen": "<img src=\"../assets/winter-adventures/frozen.webp\" alt=\"frozen\" loading=\"lazy\">",
+  "wa-hang": "<img src=\"../assets/winter-adventures/hang.webp\" alt=\"hang\" loading=\"lazy\">",
+  "wa-icicle": "<img src=\"../assets/winter-adventures/icicle.webp\" alt=\"icicle\" loading=\"lazy\">",
+  "wa-outside": "<img src=\"../assets/winter-adventures/outside.webp\" alt=\"outside\" loading=\"lazy\">",
+  "wa-puddle": "<img src=\"../assets/winter-adventures/puddle.webp\" alt=\"puddle\" loading=\"lazy\">",
+  "wa-roof": "<img src=\"../assets/winter-adventures/roof.webp\" alt=\"roof\" loading=\"lazy\">",
+  "wa-sky": "<img src=\"../assets/winter-adventures/sky.webp\" alt=\"sky\" loading=\"lazy\">",
+  "wa-snowflake": "<img src=\"../assets/winter-adventures/snowflake.webp\" alt=\"snowflake\" loading=\"lazy\">",
+  "wa-window": "<img src=\"../assets/winter-adventures/window.webp\" alt=\"window\" loading=\"lazy\">"
 }
